@@ -7,3 +7,10 @@ Our screen-cast details what Relevant Cooperation is, and how to use it.
 
 [![Screen-Cast](http://public-action.org/mob/screencast-sm.jpg)](https://www.youtube.com/watch?v=JVHjg5bXKOc&feature=youtu.be)
 
+Relevant Cooperation is a service that help folks interested in starting a new worker cooperative. In particular, helps you:
+* Find Potential Business Partners
+* Exchange Contact Information
+
+
+
+
