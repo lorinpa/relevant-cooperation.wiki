@@ -1,5 +1,9 @@
 Welcome to the Relevant-Cooperation wiki!
 
+### [Live site is located at: https://jbosswildfly-pa.rhcloud.com/co/#/](https://jbosswildfly-pa.rhcloud.com/co/#/)
+
+
 Our screen-cast details what Relevant Cooperation is, and how to use it.
 
 [![Screen-Cast](http://public-action.org/mob/screencast-sm.jpg)](https://www.youtube.com/watch?v=JVHjg5bXKOc&feature=youtu.be)
+
