@@ -39,3 +39,26 @@ The next day, Kevin logs on to the system and reads Emily’s proposal. Kevin re
 Let’s pause the story right there. Kevin and Emily have just demonstrated “Relevant Cooperation”’s  basic functionality. That is: 
 * Find potential business partners.
 * Exchange contact information. 
+
+## Expanding the Search for Potential Partners
+Emily and Kevin decide they need more partners. They need someone to handle bookkeeping, accounting, and the shipping portion of the business.  They **update Emily’s proposal.**
+
+Each proposal is set to either: _Private_ or  _Public_.
+
+_Private_ means, the only folks who can view your proposal, are your matches. When Emily published her proposal, the system could only find one person,  Kevin.  Emily published her proposal as Private. Thus, Kevin and Emily are the only folks who can view Emily’s private proposal. 
+
+_Public_ means, anyone who logs in to “Relevant Cooperation” can view your proposal. 
+
+Emily updates her proposal. Adds “we really need someone who knows about shipping and deliveries.”. Changes the proposal to _Public_.
+
+## Sometimes a Great Notion
+That brings us to our third person, Jane. 
+
+Jane is a bicycle messenger, interested in forming a cooperative messenger business. 
+
+Jane peruses the “Public Proposals” section of “Relevant Cooperation” and finds Emily’s proposal.
+
+Jane realizes she can provide all the services Emily and Kevin need. Jane works with shippers all the time. Jane routinely tracks shipping and deliveries. 
+
+Jane uses the contact information provided in Emily's proposal. Jane proposes “the business could also deliver bakery goods, by bicycle”. Emily, Kevin and Jane agree to become partners. 
+
