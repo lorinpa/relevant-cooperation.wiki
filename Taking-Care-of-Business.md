@@ -62,3 +62,26 @@ Jane realizes she can provide all the services Emily and Kevin need. Jane works 
 
 Jane uses the contact information provided in Emily's proposal. Jane proposes “the business could also deliver bakery goods, by bicycle”. Emily, Kevin and Jane agree to become partners. 
 
+## Group Decision Making
+Starting a new Worker’s Cooperative Business is likely to require additional steps.  Once you have a group of potential partners, the group may need to decide: 
+* How to divide the work.
+* Where the business should be located.
+* How to manage money.
+* Etc. Etc. Etc.
+
+"Relevant Cooperation" is a limited service. "Relevant Cooperation" does not facilitate group decision making.   That’s what “Loomio” does (https://www.loomio.org/). “Loomio” helps groups of people, make decisions together. 
+
+## Putting It All Together
+To summarize, use:
+* "Relevant Cooperation" to find potential partners/exchange contact information. 
+* “Loomio” to make group decisions.
+
+## Using “Relevant Cooperation”
+The service is free to use. The only thing you need to supply, is your email address. The service is located at: https://jbosswildfly-pa.rhcloud.com/co/ .
+
+The front page provides a simple 1-2-3 set of instructions.
+
+I’ve provided a screencast here: https://youtu.be/JVHjg5bXKOc   The screencast is a video of me using “Relevant Cooperation”.  
+
+## A Community Project
+“Relevant Cooperation” is designed to be a community project. Thus, if you are interested in sharing your ideas and/or time, please email me at: support@public-action.org . 
