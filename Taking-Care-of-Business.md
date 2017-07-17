@@ -2,6 +2,8 @@ Democracy@Work has a group in Chicago. The first meeting was held in January of 
 
 I noticed there were several services for existing worker cooperatives to post jobs. What I couldn’t find was a service for individuals like myself, to find potential cooperative business partners. Thus, I decided to build "Relevant Cooperation". 
 
+![Hand Shake](http://public-action.org/images/hand-shake.png)
+
 ## Starting a New Worker’s Cooperative Business
 Folks interested in becoming a member of a worker cooperative, have 2 options:
 Apply for a job at an existing worker cooperative.
@@ -18,6 +20,7 @@ Starting a new business requires several steps.  An important step is, find pote
 * Find who matches your criteria. Make a proposal to your matches.
 * See if others have made a proposal to you.
 
+![Three Folks](http://public-action.org/images/three-folks.png)
 ## A Story of 3 People
 Let’s describe the service in human terms,  a story of 3 people using “Relevant Cooperation”.
 
@@ -82,7 +85,7 @@ The service is free to use. The only thing you need to supply, is your email add
 The front page provides a simple 1-2-3 set of instructions.
 
 I’ve provided a screencast here: https://youtu.be/JVHjg5bXKOc   The screencast is a video of me using “Relevant Cooperation”.  
-
+![Community](http://public-action.org/images/community.png)
 ## A Community Project
 “Relevant Cooperation” is designed to be a community project. Thus, if you are interested in sharing your ideas and/or time, please email me at: support@public-action.org . 
 
