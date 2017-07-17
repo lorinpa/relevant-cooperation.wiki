@@ -85,3 +85,8 @@ I’ve provided a screencast here: https://youtu.be/JVHjg5bXKOc   The screencast
 
 ## A Community Project
 “Relevant Cooperation” is designed to be a community project. Thus, if you are interested in sharing your ideas and/or time, please email me at: support@public-action.org . 
+
+
+***
+
+_Lorin M Klugman_ is a member of the Chicago Democracy@Work group. He is a software engineer, web developer, musician, social and economic justice activist.
