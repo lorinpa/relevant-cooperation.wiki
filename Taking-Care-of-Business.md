@@ -6,8 +6,8 @@ I noticed there were several services for existing worker cooperatives to post j
 
 ## Starting a New Worker’s Cooperative Business
 Folks interested in becoming a member of a worker cooperative, have 2 options:
-Apply for a job at an existing worker cooperative.
-Start a new worker cooperative business.
+* Apply for a job at an existing worker cooperative.
+* Start a new worker cooperative business.
 
 "Relevant Cooperation" helps folks who want to start a new worker cooperative business. 
 
