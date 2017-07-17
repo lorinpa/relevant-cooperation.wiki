@@ -11,6 +11,8 @@ Relevant Cooperation is a service that help folks interested in starting a new w
 * Find Potential Business Partners
 * Exchange Contact Information
 
+Relevant Cooperation is free to use. The only thing you need to supply is your email address. 
+
 
 
 
