@@ -1,4 +1,4 @@
-### [Live site is located at: https://jbosswildfly-pa.rhcloud.com/co/#/](https://jbosswildfly-pa.rhcloud.com/co/#/)
+### [Live site is located at: https://relevant-coop.org/co/#/](https://relevant-coop.org/co/#/)
 
 Relevant Cooperation is a service that help folks interested in starting a new worker cooperative. In particular, helps you:
 * Find Potential Business Partners
