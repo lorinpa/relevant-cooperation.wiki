@@ -80,7 +80,7 @@ To summarize, use:
 * “Loomio” to make group decisions.
 
 ## Using “Relevant Cooperation”
-The service is free to use. The only thing you need to supply, is your email address. The service is located at: https://jbosswildfly-pa.rhcloud.com/co/ .
+The service is free to use. The only thing you need to supply, is your email address. The service is located at: https://relevant-coop.org/co/#/ .
 
 The front page provides a simple 1-2-3 set of instructions.
 
